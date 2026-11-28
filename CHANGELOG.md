@@ -16,7 +16,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - Consolidated release metadata and packaging script version strings for v0.1.3.
-- Kept release checks non-blocking, bounded by an eight-second timeout, and restricted release links to the official repository.
 
 ### Changed
 - Removed duplicate root-level assets in favor of the desktop package assets.
